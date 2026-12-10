@@ -229,7 +229,7 @@ footer a{color:var(--p)}
 </footer>
 <script>
 // Set this to the program's download link (e.g. Google Drive) once it is uploaded; until then the button opens Telegram.
-const DOWNLOAD_URL = '';
+const DOWNLOAD_URL = 'https://github.com/hbouzourdaz/memos/releases/latest/download/HakimMemos-Setup.exe';
 if (DOWNLOAD_URL) { const a = document.getElementById('dl'); a.href = DOWNLOAD_URL; a.lastChild.textContent = 'تحميل البرنامج' }
 document.getElementById('cp').onclick = e => navigator.clipboard.writeText(document.getElementById('rip').textContent).then(() => e.target.textContent = 'تم النسخ ✓', () => e.target.textContent = 'انسخ الرقم يدويا');
 </script>
