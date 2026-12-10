@@ -6,32 +6,30 @@
 <title>مذكرات الأستاذ حكيم بوزورداز — نسخة سطح المكتب</title>
 <meta name="claude:search" content="Library of 137 Arabic lesson plans for middle-school physics and technology, sorted by year and domain. Visitors search, filter and preview each memo's pages, download the free PDF, and unlock Word files, slide decks and a 3D virtual lab per year with a device key. Orange Material-style catalogue with cards, filters and a dark mode.">
 
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#F7FBF2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="مذكراتي">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="logo.jpg">
-<link rel="apple-touch-icon" href="logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="program/logo.png">
+<link rel="apple-touch-icon" href="program/logo.png">
+<link rel="stylesheet" href="program/fonts.css">
 <style>
 /* ==========================================================================
-   Google Material Design 3 — Light & Comfortable Orange-Seeded Desktop UI
+   Google Material Design 3 — Light & Comfortable Green-Seeded UI (same identity as program.html)
    Free PDF access for all; Word/PPTX/3D Lab unlocked per level (1000 DZD/level)
    ========================================================================== */
 :root{
   color-scheme:light;
-  --md-primary:#E85D04;
-  --md-primary-hover:#CC4E00;
+  --md-primary:#36693D;
+  --md-primary-hover:#2B5631;
   --md-on-primary:#FFFFFF;
-  --md-primary-container:#FFF0E5;
-  --md-on-primary-container:#5C2200;
+  --md-primary-container:#B8F1B9;
+  --md-on-primary-container:#1D5128;
 
-  --md-secondary:#1A73E8;
-  --md-secondary-container:#E8F0FE;
-  --md-on-secondary-container:#174EA6;
+  --md-secondary:#38656A;
+  --md-secondary-container:#BCEBF2;
+  --md-on-secondary-container:#002024;
   --md-pdf:#D93025;
   --md-pdf-container:#FCE8E6;
   --md-on-pdf-container:#A50E0E;
@@ -45,17 +43,17 @@
   --md-success-container:#E6F4EA;
   --md-star:#F9AB00;
 
-  --md-bg:#F8F9FA;
+  --md-bg:#F7FBF2;
   --md-surface:#FFFFFF;
-  --md-surface-warm:#FFFDFB;
-  --md-surface-container:#F1F3F4;
-  --md-surface-container-high:#E8EAED;
-  --md-outline:#DADCE0;
-  --md-outline-variant:#E8EAED;
+  --md-surface-warm:#FBFDF7;
+  --md-surface-container:#F1F5EC;
+  --md-surface-container-high:#E6E9E1;
+  --md-outline:#C2C9BD;
+  --md-outline-variant:#DFE4D8;
 
-  --md-ink:#202124;
-  --md-ink-variant:#5F6368;
-  --md-ink-muted:#70757A;
+  --md-ink:#181D18;
+  --md-ink-variant:#424940;
+  --md-ink-muted:#72796F;
 
   --md-elev-1:0 1px 2px rgba(60,64,67,.10),0 1px 3px 1px rgba(60,64,67,.06);
   --md-elev-2:0 1px 3px rgba(60,64,67,.14),0 4px 8px 3px rgba(60,64,67,.07);
@@ -69,15 +67,15 @@
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --md-primary:#F58233;
-  --md-primary-hover:#FF944D;
-  --md-on-primary:#1F1206;
-  --md-primary-container:#422D1F;
-  --md-on-primary-container:#FFE2CE;
+  --md-primary:#9DD49F;
+  --md-primary-hover:#B8F1B9;
+  --md-on-primary:#00390F;
+  --md-primary-container:#1D5128;
+  --md-on-primary-container:#B8F1B9;
 
-  --md-secondary:#8AB4F8;
-  --md-secondary-container:#283A56;
-  --md-on-secondary-container:#D2E3FC;
+  --md-secondary:#A0CFD5;
+  --md-secondary-container:#1F4D52;
+  --md-on-secondary-container:#BCEBF2;
   --md-pdf:#F28B82;
   --md-pdf-container:#462A2D;
   --md-on-pdf-container:#FAD2CF;
@@ -91,26 +89,26 @@
   --md-success-container:#233D2E;
 
   /* Soft Dim Slate (Light-Dark, comfortable & airy) */
-  --md-bg:#232730;
-  --md-surface:#2C313C;
-  --md-surface-warm:#282D37;
-  --md-surface-container:#343A47;
-  --md-surface-container-high:#3D4454;
-  --md-outline:#4C5568;
-  --md-outline-variant:#3A4150;
+  --md-bg:#101510;
+  --md-surface:#181D18;
+  --md-surface-warm:#1A1F1A;
+  --md-surface-container:#1C211C;
+  --md-surface-container-high:#262B25;
+  --md-outline:#424940;
+  --md-outline-variant:#2F352E;
 
-  --md-ink:#F1F3F6;
-  --md-ink-variant:#C8CED9;
-  --md-ink-muted:#9CA5B5;
+  --md-ink:#E0E4DB;
+  --md-ink-variant:#C2C9BD;
+  --md-ink-muted:#8C9388;
 
   --md-elev-1:0 1px 3px rgba(0,0,0,.18);
   --md-elev-2:0 4px 12px rgba(0,0,0,.24);
   --md-elev-3:0 10px 28px rgba(0,0,0,.35);
 }
-:root[data-theme="dark"] .toolbar{background:rgba(35,39,48,.92)}
-:root[data-theme="dark"] nav.bn{background:rgba(44,49,60,.96)}
-:root[data-theme="dark"] .fav{background:rgba(44,49,60,.92)}
-:root[data-theme="dark"] .tile .no{background:rgba(35,39,48,.72);color:var(--md-ink)}
+:root[data-theme="dark"] .toolbar{background:rgba(16,21,16,.92)}
+:root[data-theme="dark"] nav.bn{background:rgba(24,29,24,.96)}
+:root[data-theme="dark"] .fav{background:rgba(24,29,24,.92)}
+:root[data-theme="dark"] .tile .no{background:rgba(16,21,16,.72);color:var(--md-ink)}
 :root[data-theme="dark"] .dl a.doc{color:#D2E3FC}
 :root[data-theme="dark"] .dl a.ppt{color:#FFDCC4}
 :root[data-theme="dark"] mark{background:#665200;color:#FFF8C5}
@@ -143,7 +141,7 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
 .brand-logo{
   width:42px;height:42px;border-radius:50%;
   padding:2px;background:var(--md-primary);
-  flex:none;overflow:hidden;box-shadow:0 2px 6px rgba(232,93,4,.22);
+  flex:none;overflow:hidden;box-shadow:0 2px 6px rgba(54,105,61,.22);
 }
 .brand-logo img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff}
 .brand-text b{display:block;font-family:var(--fd);font-size:15px;font-weight:800;color:var(--md-ink);line-height:1.2}
@@ -190,6 +188,10 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
   .lic-btn .lic-short{display:inline}
 }
 @media(max-width:760px){.topbar-nav{display:none}}
+.prog-m{display:none;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:var(--r-pill);background:var(--md-primary);color:var(--md-on-primary);box-shadow:var(--md-elev-1);font-family:var(--fd);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.prog-m svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2}
+@media(max-width:760px){.prog-m{display:inline-flex}.topbar-actions .lic-btn{display:none}}
+@media(max-width:360px){.prog-m .pm-x{display:none}}
 
 /* Pro Guide Dialog */
 #guideDlg{width:min(760px,95vw);max-height:92dvh;margin:auto;border-radius:var(--r-xl);padding:20px 22px;box-shadow:var(--md-elev-3);overflow-y:auto}
@@ -220,7 +222,7 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
 
 .topbar-actions{display:flex;align-items:center;gap:8px;flex:none}
 .lic-btn{
-  border:1px solid #FAD2B8;
+  border:1px solid #C2E6C4;
   background:var(--md-primary);
   color:#fff;
   border-radius:var(--r-pill);
@@ -228,7 +230,7 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
   font-family:var(--fd);font-size:12.5px;font-weight:700;
   display:inline-flex;align-items:center;gap:6px;
   cursor:pointer;transition:background .15s,transform .1s;white-space:nowrap;
-  box-shadow:0 2px 8px rgba(232,93,4,.22);
+  box-shadow:0 2px 8px rgba(54,105,61,.22);
 }
 .lic-btn:hover{background:var(--md-primary-hover)}
 .lic-btn.all-ok{border-color:#CEEAD6;background:var(--md-success-container);color:var(--md-success);box-shadow:none}
@@ -257,8 +259,8 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
 .hero-intro{display:flex;align-items:center;gap:16px}
 .hero-avatar{
   width:72px;height:72px;border-radius:50%;padding:3px;
-  background:linear-gradient(135deg,#FF8533,var(--md-primary));
-  flex:none;box-shadow:0 6px 18px rgba(232,93,4,.2);
+  background:linear-gradient(135deg,#5BB76A,var(--md-primary));
+  flex:none;box-shadow:0 6px 18px rgba(54,105,61,.2);
 }
 .hero-avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff}
 .hero-intro h1{font-size:clamp(21px,2.8vw,30px);color:var(--md-ink);margin-bottom:4px}
@@ -375,7 +377,7 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
 
 /* Tanqit Top Promo Strip (Distinctive Professional Royal-Blue Banner) */
 .promo-top{
-  background:linear-gradient(90deg,#1E3A8A 0%,#2563EB 55%,#1D4ED8 100%);
+  background:linear-gradient(90deg,#1D5128 0%,#36693D 60%,#2B5631 100%);
   color:#FFFFFF;
   border-bottom:1px solid rgba(255,255,255,.16);
   padding:9px 0;
@@ -391,7 +393,7 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
 }
 .promo-ico svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2}
 .promo-info b{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--fd);font-size:14.5px;color:#FFFFFF}
-.promo-tag{background:#FDE68A;color:#78350F;font-size:11px;padding:2px 9px;border-radius:var(--r-pill);font-weight:700}
+.promo-tag{background:#FFDCBF;color:#4B2800;font-size:11px;padding:2px 9px;border-radius:var(--r-pill);font-weight:700}
 .promo-info small{display:block;font-size:12px;color:rgba(255,255,255,.88);margin-top:2px}
 .promo-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .cd-box{
@@ -400,17 +402,17 @@ h1,h2,h3,h4{font-family:var(--fd);margin:0;line-height:1.25;font-weight:700}
   border-radius:var(--r-md);padding:5px 10px;
 }
 .cd-seg{text-align:center;min-width:30px}
-.cd-seg span{display:block;font-family:var(--fm);font-size:14px;font-weight:700;color:#FDE68A;line-height:1.1}
+.cd-seg span{display:block;font-family:var(--fm);font-size:14px;font-weight:700;color:#FFDCBF;line-height:1.1}
 .cd-seg i{display:block;font-style:normal;font-family:var(--fd);font-size:9.5px;color:rgba(255,255,255,.82)}
 .cd-sep{font-weight:700;color:rgba(255,255,255,.6);font-size:13px}
 .promo-cta{
   display:inline-flex;align-items:center;gap:6px;
-  background:#FFFFFF;color:#1E3A8A;text-decoration:none;
+  background:#FFFFFF;color:#1D5128;text-decoration:none;
   border-radius:var(--r-pill);padding:8px 16px;
   font-family:var(--fd);font-size:12.5px;font-weight:700;white-space:nowrap;
   box-shadow:0 2px 10px rgba(0,0,0,.18);
 }
-.promo-cta:hover{background:#EFF6FF}
+.promo-cta:hover{background:#F1F5EC}
 .promo-cta svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
 
 /* Payment & Contact Highlight */
@@ -608,7 +610,7 @@ dialog::backdrop{background:rgba(32,33,36,.38);backdrop-filter:blur(3px)}
 
 .unlock-upsell{
   background:var(--md-primary-container);
-  border:1px solid #FAD2B8;
+  border:1px solid #C2E6C4;
   border-radius:var(--r-lg);
   padding:14px;text-align:center;
 }
@@ -664,7 +666,7 @@ dialog::backdrop{background:rgba(32,33,36,.38);backdrop-filter:blur(3px)}
 .lvl-pick.ok span{color:var(--md-success)}
 
 .key-input{width:100%;font-family:var(--fm);font-size:14.5px;font-weight:600;letter-spacing:.08em;background:var(--md-surface);border:1.5px solid var(--md-outline);border-radius:var(--r-md);padding:8px 10px;color:var(--md-ink);direction:ltr;text-align:center;text-transform:uppercase}
-.key-input:focus{outline:none;border-color:var(--md-primary);box-shadow:0 0 0 3px rgba(232,93,4,.15)}
+.key-input:focus{outline:none;border-color:var(--md-primary);box-shadow:0 0 0 3px rgba(54,105,61,.15)}
 .key-input.err{border-color:var(--md-pdf);background:#FFF8F8}
 .err-msg{color:var(--md-pdf);font-size:12px;font-weight:600;margin-top:4px;min-height:16px;text-align:center}
 
@@ -826,7 +828,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
 <header class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <div class="brand-logo"><img src="logo.jpg" alt="شعار الأستاذ حكيم بوزورداز"></div>
+      <div class="brand-logo"><img src="program/logo.png" alt="شعار الأستاذ حكيم بوزورداز"></div>
       <div class="brand-text">
         <b>مذكرات الأستاذ حكيم بوزورداز</b>
         <small>متوسطة إسغيد علي – بني جماتي · 2026/2027</small>
@@ -850,6 +852,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
     </nav>
 
     <div class="topbar-actions">
+      <a class="prog-m" href="program.html" aria-label="البرنامج المكتبي"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>البرنامج<span class="pm-x"> المكتبي</span></span></a>
       <button type="button" class="theme-btn" id="themeBtn" aria-label="تبديل الوضع المضيء والداكن" title="الوضع المضيء / الداكن"></button>
       <button type="button" class="lic-btn" id="licBtn" title="ملفات Word والعروض والمخبر الافتراضي في البرنامج المكتبي">
         <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
@@ -863,7 +866,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
 <section class="hero-band">
   <div class="wrap hero-grid">
     <div class="hero-intro">
-      <div class="hero-avatar"><img src="logo.jpg" alt="الأستاذ حكيم بوزورداز"></div>
+      <div class="hero-avatar"><img src="program/logo.png" alt="الأستاذ حكيم بوزورداز"></div>
       <div>
         <h1 id="ttl">كل المذكرات</h1>
         <p id="sub">العلوم الفيزيائية والتكنولوجيا – التعليم المتوسط</p>
@@ -978,7 +981,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
 <footer class="site-footer">
   <div class="wrap footer-in">
     <div class="footer-brand">
-      <img src="logo.jpg" alt="الأستاذ حكيم بوزورداز">
+      <img src="program/logo.png" alt="الأستاذ حكيم بوزورداز">
       <div>
         <b>إعداد الأستاذ حكيم بوزورداز</b>
         <small>أستاذ العلوم الفيزيائية والتكنولوجيا – متوسطة إسغيد علي، بني جماتي</small>
@@ -995,7 +998,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
 <!-- Pro Features, Payment & Site Guide Modal -->
 <dialog id="guideDlg" aria-labelledby="guideTitle">
   <div class="lic-head" style="margin-bottom:8px">
-    <img src="logo.jpg" alt="الشعار">
+    <img src="program/logo.png" alt="الشعار">
     <div style="flex:1">
       <h2 id="guideTitle">دليل النسخة Pro وطريقة الاشتراك</h2>
       <small>كل ما يخص منصة مذكرات الأستاذ حكيم بوزورداز</small>
@@ -1086,7 +1089,7 @@ button:active,.dl a:active,.lvl-card:active,.lvl-pick:active,.promo-cta:active,.
 <!-- Word / PowerPoint / 3D lab: available in the desktop program -->
 <dialog id="licDlg" aria-labelledby="licTitle">
   <div class="lic-head">
-    <img src="logo.jpg" alt="الشعار">
+    <img src="program/logo.png" alt="الشعار">
     <div>
       <h2 id="licTitle">Word وPowerPoint والمخبر الافتراضي في البرنامج المكتبي</h2>
       <small>ملفات PDF مجانية هنا للجميع · الصيغ الكاملة في البرنامج بـ 1000 دج لكل مستوى</small>
@@ -1157,7 +1160,7 @@ function paintTheme(){
   const d=isDark();
   $('themeBtn').innerHTML=d?SUN:MOON;
   $('themeBtn').setAttribute('aria-label',d?'الوضع المضيء':'الوضع الداكن المريح');
-  document.querySelector('meta[name=theme-color]').content=d?'#232730':'#FFFFFF';
+  document.querySelector('meta[name=theme-color]').content=d?'#101510':'#F7FBF2';
 }
 try{const t=localStorage.getItem('hkm_theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
 paintTheme();
