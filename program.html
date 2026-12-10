@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج مذكرات الأستاذ حكيم بوزورداز — نسخة سطح المكتب</title>
+<meta name="claude:search" content="Product page for a Windows desktop app that holds 137 Arabic physics lesson plans offline. It compares the free PDF edition with per-year activation for Word files, PowerPoint decks and 3D simulations, shows real screenshots, the four activation steps and an FAQ. Light green Material design with the author's cartoon avatar.">
+
+<link rel="icon" href="program/logo.png">
+<link rel="stylesheet" href="program/fonts.css">
+<style>
+/* Material 3 — scheme from the logo green (#5BB76A), warm accent from the logo skin tone. Light only, calm surfaces. */
+:root{
+ --p:#36693d;--onp:#fff;--pc:#b8f1b9;--onpc:#1d5128;--sc:#d3e8d0;--onsc:#0f1f10;--tc:#bcebf2;--ontc:#002024;
+ --s:#f7fbf2;--sc0:#fff;--sc1:#f1f5ec;--sc2:#ebefe6;--sc3:#e6e9e1;--on:#181d18;--onv:#424940;--o:#72796f;--ov:#c2c9bd;
+ --skin:#ffdcbf;--onskin:#4b2800;--f:'Readex Pro',system-ui,sans-serif;
+ --e1:0 1px 2px rgba(0,0,0,.08),0 1px 3px 1px rgba(0,0,0,.05);--e3:0 4px 8px 3px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--s);color:var(--on);font:16px/1.75 var(--f)}
+a{color:inherit}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+svg.i{width:22px;height:22px;fill:currentColor;flex:none}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--s) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--sc3)}
+.top .w{display:flex;align-items:center;gap:14px;height:68px}
+.top img{width:42px;height:42px;border-radius:50%}
+.top b{font-weight:700;font-size:16px}
+.top nav{margin-inline-start:auto;display:flex;gap:4px}
+.top nav a{text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500;color:var(--onv)}
+.top nav a:hover{background:var(--sc2);color:var(--on)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 26px;border-radius:999px;font:600 15px var(--f);text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn.f{background:var(--p);color:var(--onp);box-shadow:var(--e1)}.btn.f:hover{box-shadow:var(--e3)}
+.btn.t{background:var(--sc);color:var(--onsc)}
+.btn.o{border:1px solid var(--o);color:var(--p);background:none}
+/* hero */
+.hero{padding:56px 0 30px}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:8px;background:var(--pc);color:var(--onpc);font-size:13.5px;font-weight:600}
+h1{font-size:clamp(30px,3.6vw,46px);line-height:1.3;margin:16px 0 14px;font-weight:700;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--p)}
+.lead{font-size:18px;color:var(--onv);margin:0 0 26px;font-weight:300}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.facts div b{display:block;font-size:26px;font-weight:700;color:var(--p);line-height:1.2}
+.facts div span{font-size:13.5px;color:var(--onv)}
+.shot{border-radius:20px;overflow:hidden;box-shadow:var(--e3);background:var(--sc0);border:1px solid var(--sc3)}
+.shot img{display:block;width:100%}
+.hero .shot{transform:perspective(1400px) rotateY(6deg);transform-origin:left center}
+/* sections */
+section{padding:56px 0}
+h2{font-size:clamp(24px,2.6vw,32px);margin:0 0 8px;font-weight:700}
+.sub{color:var(--onv);margin:0 0 30px;font-weight:300;font-size:17px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--sc1);border-radius:16px;padding:22px}
+.card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--pc);color:var(--onpc);margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:17px;font-weight:600}
+.card p{margin:0;color:var(--onv);font-size:14.5px}
+/* plans */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{border-radius:24px;padding:28px;background:var(--sc0);border:1px solid var(--ov)}
+.plan.pro{background:var(--pc);border-color:transparent;color:var(--onpc)}
+.plan h3{margin:0;font-size:22px;font-weight:700}
+.price{font-size:15px;margin:4px 0 18px;color:var(--onv)}.plan.pro .price{color:var(--onpc)}
+.price b{font-size:30px;font-weight:700;color:var(--on)}.plan.pro .price b{color:var(--onpc)}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.plan li svg{width:20px;height:20px;margin-top:4px}
+.plan li.no{color:var(--o)}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gal figure{margin:0}
+.gal figcaption{font-size:14px;color:var(--onv);margin-top:10px;text-align:center}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{background:var(--sc0);border:1px solid var(--sc3);border-radius:16px;padding:20px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--p);color:var(--onp);font-weight:700;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:16px;font-weight:600}
+.step p{margin:0;font-size:14px;color:var(--onv)}
+.pay{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;padding:16px 20px;border-radius:16px;background:var(--skin);color:var(--onskin)}
+.pay code{font:700 19px Consolas,monospace;direction:ltr;letter-spacing:.04em}
+.pay button{margin-inline-start:auto;height:40px;padding:0 18px;border-radius:999px;border:0;background:var(--onskin);color:#fff;font:600 14px var(--f);cursor:pointer}
+/* faq + req */
+.two{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:start}
+.req{background:var(--sc1);border-radius:20px;padding:24px}
+.req h3{margin:0 0 10px;font-size:18px}
+.req ul{margin:0;padding-inline-start:20px;color:var(--onv);font-size:15px}
+details{background:var(--sc0);border:1px solid var(--sc3);border-radius:14px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";color:var(--p);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 14px;color:var(--onv);font-size:15px}
+/* final */
+.final{background:var(--p);color:var(--onp);border-radius:28px;padding:40px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.final img{width:88px;height:88px;border-radius:50%;border:3px solid rgba(255,255,255,.35)}
+.final h2{margin:0}.final p{margin:4px 0 0;opacity:.9;font-weight:300}
+.final .btn{background:#fff;color:var(--p);margin-inline-start:auto}
+footer{padding:30px 0 40px;color:var(--onv);font-size:14px;text-align:center}
+footer a{color:var(--p)}
+@media (max-width:900px){.hero .w,.plans,.gal,.two{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.hero .shot{transform:none}.top nav{display:none}}
+@media (max-width:560px){.feat,.steps{grid-template-columns:1fr}.final{padding:26px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="ok" viewBox="0 0 24 24"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol>
+ <symbol id="pc" viewBox="0 0 24 24"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></symbol>
+ <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></symbol>
+ <symbol id="srch" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
+ <symbol id="off" viewBox="0 0 24 24"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></symbol>
+ <symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3L18.6 8 12 11.7 5.4 8 12 4.3zM5 9.7l6 3.4v6.6l-6-3.3V9.7zm8 10v-6.6l6-3.4v6.7l-6 3.3z"/></symbol>
+ <symbol id="slides" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 7h10v7H7zm0 9h10v1.5H7z"/></symbol>
+ <symbol id="print" viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></symbol>
+ <symbol id="send" viewBox="0 0 24 24"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></symbol>
+</svg>
+
+<header class="top"><div class="w">
+ <img src="program/logo.png" alt=""><b>مذكرات الأستاذ حكيم بوزورداز</b>
+ <nav><a href="#features">المميزات</a><a href="#plans">مجاني أم مفعّل؟</a><a href="#activate">التفعيل</a><a href="#faq">أسئلة شائعة</a><a href="index.html">← الموقع</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+ <div>
+  <span class="tag"><svg class="i" style="width:18px;height:18px"><use href="#pc"/></svg>برنامج لسطح المكتب · Windows</span>
+  <h1>كل مذكراتك في <em>برنامج واحد</em>، يعمل دون إنترنت</h1>
+  <p class="lead">137 مذكرة في العلوم الفيزيائية والتكنولوجيا للتعليم المتوسط، مرتّبة حسب المستوى والمقطع، تقرؤها وتطبعها بصيغة PDF مجانا، وتفعّل ما تحتاجه لتحصل على ملفات Word القابلة للتعديل وعروض PowerPoint والمحاكاة ثلاثية الأبعاد.</p>
+  <div class="ctas">
+   <a class="btn f" id="dl" href="https://t.me/hbouzourdaz"><svg class="i"><use href="#off"/></svg>احصل على البرنامج</a>
+   <a class="btn o" href="#plans">ماذا يتضمّن؟</a>
+  </div>
+  <div class="facts"><div><b>137</b><span>مذكرة</span></div><div><b>4</b><span>مستويات</span></div><div><b>PDF</b><span>مجانا للجميع</span></div><div><b>3D</b><span>محاكاة تفاعلية</span></div></div>
+ </div>
+ <div class="shot"><img src="program/home.webp" alt="الشاشة الرئيسية للبرنامج: بطاقات المذكرات مرتّبة حسب المقطع"></div>
+</div></div>
+
+<section id="features"><div class="w">
+ <h2>صُمّم للأستاذ، لا للمتصفّح</h2>
+ <p class="sub">واجهة هادئة بنظام Material من غوغل، بهوية الشعار وألوانه الفاتحة المريحة للعين.</p>
+ <div class="feat">
+  <div class="card"><div class="ic"><svg class="i"><use href="#off"/></svg></div><h3>يعمل دون إنترنت</h3><p>كل المذكرات داخل البرنامج. ثبّته مرة واحدة واستعمله في القسم أو في البيت.</p></div>
+  <div class="card"><div class="ic"><svg class="i"><use href="#srch"/></svg></div><h3>بحث وتصفية فورية</h3><p>ابحث بالعنوان أو الوحدة، وصفِّ حسب المقطع ونوع الحصة، واحفظ مذكراتك المفضّلة.</p></div>
+  <div class="card"><div class="ic"><svg class="i"><use href="#print"/></svg></div><h3>قراءة وطباعة PDF</h3><p>قارئ مدمج واضح مع التكبير والطباعة المباشرة، والتنقّل بين المذكرات بنقرة.</p></div>
+  <div class="card"><div class="ic"><svg class="i"><use href="#pdf"/></svg></div><h3>ملفات Word قابلة للتعديل</h3><p>بعد التفعيل: افتح المذكرة في Word وعدّلها حسب قسمك وتاريخك.</p></div>
+  <div class="card"><div class="ic"><svg class="i"><use href="#slides"/></svg></div><h3>عروض PowerPoint</h3><p>بعد التفعيل: عرض لكل مذكرة بنسختين، فاتحة وداكنة، جاهز للسبورة الرقمية.</p></div>
+  <div class="card"><div class="ic"><svg class="i"><use href="#cube"/></svg></div><h3>محاكاة ثلاثية الأبعاد</h3><p>بعد التفعيل: تجربة تفاعلية مرتبطة بكل حصة، من الدارة الكهربائية إلى الضوء والمادة.</p></div>
+ </div>
+</div></section>
+
+<section id="plans" style="background:var(--sc1)"><div class="w">
+ <h2>مجاني أم مفعّل؟</h2>
+ <p class="sub">البرنامج نفسه للجميع. التفعيل يضيف الملفات القابلة للتعديل والوسائل التفاعلية، لكل مستوى على حدة.</p>
+ <div class="plans">
+  <div class="plan">
+   <h3>النسخة المجانية</h3><div class="price"><b>0 دج</b></div>
+   <ul>
+    <li><svg class="i"><use href="#ok"/></svg>كل المذكرات الـ137 بصيغة PDF للقراءة</li>
+    <li><svg class="i"><use href="#ok"/></svg>الطباعة المباشرة من البرنامج</li>
+    <li><svg class="i"><use href="#ok"/></svg>البحث والتصفية والمفضّلة</li>
+    <li class="no"><svg class="i"><use href="#lock"/></svg>ملفات Word القابلة للتعديل</li>
+    <li class="no"><svg class="i"><use href="#lock"/></svg>عروض PowerPoint</li>
+    <li class="no"><svg class="i"><use href="#lock"/></svg>المحاكاة ثلاثية الأبعاد</li>
+   </ul>
+  </div>
+  <div class="plan pro">
+   <h3>النسخة المفعّلة</h3><div class="price"><b>1000 دج</b> للمستوى الواحد · تفعيل دائم</div>
+   <ul>
+    <li><svg class="i"><use href="#ok"/></svg>كل ما في النسخة المجانية</li>
+    <li><svg class="i"><use href="#ok"/></svg>ملفات Word القابلة للتعديل لمذكرات المستوى</li>
+    <li><svg class="i"><use href="#ok"/></svg>عروض PowerPoint بنسختين: فاتحة وداكنة</li>
+    <li><svg class="i"><use href="#ok"/></svg>المحاكاة ثلاثية الأبعاد لكل حصة</li>
+    <li><svg class="i"><use href="#ok"/></svg>مفتاح واحد يمكن أن يفعّل عدّة مستويات</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>من داخل البرنامج</h2>
+ <p class="sub">لقطات حقيقية من نسخة سطح المكتب.</p>
+ <div class="gal">
+  <figure><div class="shot"><img loading="lazy" src="program/viewer.webp" alt="قارئ المذكرة مع أزرار Word وPowerPoint والمحاكاة"></div><figcaption>قارئ المذكرة، ومنه تفتح Word وPowerPoint والمحاكاة</figcaption></figure>
+  <figure><div class="shot"><img loading="lazy" src="program/sim.webp" alt="محاكاة الدارة الكهربائية ثلاثية الأبعاد"></div><figcaption>المحاكاة ثلاثية الأبعاد: الدارة الكهربائية</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="activate" style="background:var(--sc1)"><div class="w">
+ <h2>التفعيل في أربع خطوات</h2>
+ <p class="sub">المفتاح مرتبط بجهازك: يُولَّد من «معرّف الجهاز» الظاهر داخل البرنامج.</p>
+ <div class="steps">
+  <div class="step"><h3>انسخ معرّف الجهاز</h3><p>من زر «تفعيل البرنامج» أعلى الشاشة، بالشكل HKM-XXXX-XXXX-XXXX.</p></div>
+  <div class="step"><h3>ادفع عبر BaridiMob</h3><p>1000 دج لكل مستوى تريد تفعيله.</p></div>
+  <div class="step"><h3>أرسل الوصل والمعرّف</h3><p>عبر تلغرام أو البريد الإلكتروني.</p></div>
+  <div class="step"><h3>أدخل المفتاح</h3><p>الصقه في خانة المفتاح واضغط «تفعيل». ينفتح المستوى فورا.</p></div>
+ </div>
+ <div class="pay"><span>حساب BaridiMob (RIP)</span><code id="rip">00799999002058843442</code><button id="cp">نسخ الرقم</button></div>
+</div></section>
+
+<section id="faq"><div class="w two">
+ <div class="req">
+  <h3>متطلّبات التشغيل</h3>
+  <ul>
+   <li>Windows 10 أو 11، نسخة 64 بت</li>
+   <li>نحو 1 غيغابايت من المساحة بعد التثبيت</li>
+   <li>Microsoft Office (أو برنامج يفتح ملفات Word وPowerPoint) للملفات المفعّلة</li>
+   <li>لا يحتاج اتصالا بالإنترنت بعد التثبيت</li>
+  </ul>
+ </div>
+ <div>
+  <details open><summary>هل يمكنني استعمال المفتاح على جهاز آخر؟</summary><p>لا. كل مفتاح خاص بمعرّف جهاز واحد. لجهاز ثانٍ يلزم مفتاح ثانٍ.</p></details>
+  <details><summary>أعدت تثبيت Windows، فهل يضيع التفعيل؟</summary><p>إعادة تثبيت Windows تغيّر معرّف الجهاز، فيلزم مفتاح جديد. راسلنا بالمعرّف الجديد مع وصل الدفع السابق.</p></details>
+  <details><summary>هل أحتاج التفعيل لقراءة المذكرات؟</summary><p>لا. كل المذكرات بصيغة PDF مجانية للقراءة والطباعة. التفعيل للملفات القابلة للتعديل والعروض والمحاكاة.</p></details>
+  <details><summary>كيف أفعّل أكثر من مستوى؟</summary><p>اختر المستويات عند الدفع (1000 دج لكل مستوى)، ويصلك مفتاح واحد يفتحها كلها، أو مفتاح لكل مستوى.</p></details>
+  <details><summary>أين تُحفظ تعديلاتي على ملف Word؟</summary><p>يفتح البرنامج نسخة مؤقتة. احفظها باسم جديد في المكان الذي تريده (ملف ← حفظ باسم) لتحتفظ بتعديلاتك.</p></details>
+ </div>
+</div></section>
+
+<div class="w"><div class="final">
+ <img src="program/logo.png" alt="">
+ <div><h2>جاهز لتجربة البرنامج؟</h2><p>اطلب رابط التحميل، واقرأ كل المذكرات مجانا من اليوم الأول.</p></div>
+ <a class="btn" href="https://t.me/hbouzourdaz"><svg class="i"><use href="#send"/></svg>راسلنا على تلغرام</a>
+</div></div>
+
+<footer>
+ إعداد الأستاذ حكيم بوزورداز · متوسطة إسغيد علي – بني جماتي ·
+ <a href="https://t.me/hbouzourdaz">تلغرام @hbouzourdaz</a> · <a href="mailto:hbouzourdaz@gmail.com">البريد</a> · <a href="index.html">العودة إلى الموقع</a>
+</footer>
+<script>
+// Set this to the program's download link (e.g. Google Drive) once it is uploaded; until then the button opens Telegram.
+const DOWNLOAD_URL = '';
+if (DOWNLOAD_URL) { const a = document.getElementById('dl'); a.href = DOWNLOAD_URL; a.lastChild.textContent = 'تحميل البرنامج' }
+document.getElementById('cp').onclick = e => navigator.clipboard.writeText(document.getElementById('rip').textContent).then(() => e.target.textContent = 'تم النسخ ✓', () => e.target.textContent = 'انسخ الرقم يدويا');
+</script>
+</body>
+</html>
